@@ -94,3 +94,10 @@ Run in order — each notebook produces outputs consumed by the next:
 - `post_auth_risk_score` **excluded** — post-authorization signal (data leakage)
 - Validation = September 2023 — strict temporal split, no random K-Fold
 - Evaluation metric = **PR-AUC**, not accuracy (misleading under class imbalance)
+
+  ---
+
+## 👤 Author
+
+**Diego MB** — Data Scientist  
+[GitHub](https://github.com/DiegoMB99) · [LinkedIn](https://www.linkedin.com/in/diego-moran-becares-b53308151/)
